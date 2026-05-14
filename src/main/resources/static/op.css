@@ -1,0 +1,56 @@
+/* Màu nền tổng thể của toàn bộ trang (màu xám nhạt) */
+body {
+    background-color: #f2f2f2;
+    padding-top: 40px;
+}
+
+/* Tùy chỉnh khối Card (đóng vai trò như cái Panel trong ảnh đề bài) */
+.custom-panel {
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Tùy chỉnh phần Tiêu đề của Panel (User, List of Users) */
+.custom-panel-header {
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #d3d3d3;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #555;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+/* Phần thân chứa nội dung của Panel */
+.custom-panel-body {
+    padding: 20px;
+}
+
+/* Định dạng nhãn (Label) trong Form */
+.form-label-custom {
+    font-weight: bold;
+    color: #333;
+    margin-top: 6px;
+}
+
+/* Căn chỉnh nút bấm bên phải */
+.form-actions {
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* Định dạng bảng danh sách */
+.table th {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #333;
+    border-bottom: 2px solid #ddd !important;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
